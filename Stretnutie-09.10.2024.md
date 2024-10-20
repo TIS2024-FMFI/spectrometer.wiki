@@ -2,7 +2,8 @@
 
 ***
 
-#### účastníci: Lukáš Košina, Alex Juráška, Lenka Záhradníková
+#### účastníci: 
+* Lukáš Košina, Alex Juráška, Lenka Záhradníková
 
 ***
 
@@ -18,5 +19,6 @@ Tím úpravil a dokončil katalóg požiadaviek a poslal ho cvičiacemu na overe
 #### 
 
 ***
-#### Plán nasledujúceho stretnutia (15.10.2024): Návrh webovej stránky.
+#### Plán nasledujúceho stretnutia:
+Utorok (15.10.2024): Návrh webovej stránky.
 
