@@ -2,7 +2,8 @@
 
 ***
 
-#### účastníci* Lukáš Košina, Alex Juráška, Lenka Záhradníková
+#### účastníci
+* Lukáš Košina, Alex Juráška, Lenka Záhradníková
 
 ***
 
