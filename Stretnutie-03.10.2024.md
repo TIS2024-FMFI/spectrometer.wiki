@@ -27,5 +27,6 @@ Rozbehanie softvéru od KVANTu na počítači držiteľa kamery. Analýza softv�
 * Pripraviť si otázky týkajuce sa PDF súboru ak nie je niečo jasné.
 
 ***
-#### Plán nasledujúceho stretnutia (8.10.2024).
+#### Plán nasledujúceho stretnutia 
+utorok (8.10.2024).
 
