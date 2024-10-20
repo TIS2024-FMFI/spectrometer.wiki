@@ -8,7 +8,7 @@
 ***
 
 #### Agenda
-* Rozpísanie ponzámok do zápisnice
+* Rozpísanie poznámok do zápisnice
 * Dohoda ohľadom jazykov na webovú stránku.
 * Diskusia ohľadom katalógu požiadaviek
 
