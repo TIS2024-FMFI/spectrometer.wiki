@@ -2,18 +2,19 @@
 
 ***
 
-#### účastníci: Lukáš Košina, Alex Juráška, Lenka Záhradníková
+#### účastníci
+* Lukáš Košina, Alex Juráška, Lenka Záhradníková
 
 ***
 
-#### Agenda:
+#### Agenda
 * Rozpísanie ponzámok do zápisnice
 * Dohoda ohľadom jazykov na webovú stránku.
 * Diskusia ohľadom katalógu požiadaviek
 
 ***
 
-#### Práca na stretnutí: 
+#### Práca na stretnutí 
 
 Neoficiálna dohoda o používaní Bootstrap a jQuery na vytvorenie webovej aplikácie. Objasnenie obsahu katalógu požiadaviek (kapitoly, slovník, odkazy)
 
@@ -21,7 +22,7 @@ Neoficiálna dohoda o používaní Bootstrap a jQuery na vytvorenie webovej apli
 
 ***
 
-#### Rozdelenie úloh na ďalší týždeň:
+#### Rozdelenie úloh na ďalší týždeň
 * Lenka dostala za úlohu spísať zápisnicu.
 * Lukáš dostal za úlohu kontaktovať pána Schejbala a doc. Ing. Peter Lacko, PhD.
 * Alex dostal za úlohu napísať prvé kapitoly katalógu požiadaviek.
