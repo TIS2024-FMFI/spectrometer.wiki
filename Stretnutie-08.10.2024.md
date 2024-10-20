@@ -28,5 +28,6 @@ Neoficiálna dohoda o používaní Bootstrap a jQuery na vytvorenie webovej apli
 * Alex dostal za úlohu napísať prvé kapitoly katalógu požiadaviek.
 
 ***
-#### Plán nasledujúceho stretnutia (9.10.2024): Úprava katalógu požiadaviek.
+#### Plán nasledujúceho stretnutia 
+Streda (9.10.2024): Úprava katalógu požiadaviek.
 
