@@ -2,16 +2,17 @@
 
 ***
 
-#### účastníci: Lukáš Košina, Alex Juráška,  Kristián Rusnák, Lenka Záhradníková
+#### účastníci
+* Lukáš Košina, Alex Juráška,  Kristián Rusnák, Lenka Záhradníková
 
 ***
 
-#### Agenda:
+#### Agenda
 * Vytvoriť základný layout webovej stránky. 
 
 ***
 
-#### Práca na stretnutí: 
+#### Práca na stretnutí
 
 Tím základne navrhol dizajn webovej stránky.
 
@@ -21,7 +22,8 @@ Tím základne navrhol dizajn webovej stránky.
 
 #### Rozdelenie úloh na ďalší týždeň:
 
-
 ***
-#### Plán nasledujúceho stretnutia štvrtok (17.10. 2024): Stretnutie s pánom Schejbalom
+
+#### Plán nasledujúceho stretnutia
+štvrtok (17.10. 2024): Stretnutie s pánom Schejbalom
 
