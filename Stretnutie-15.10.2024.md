@@ -20,10 +20,6 @@ Tím základne navrhol dizajn webovej stránky.
 
 ***
 
-#### Rozdelenie úloh na ďalší týždeň:
-
-***
-
 #### Plán nasledujúceho stretnutia
 štvrtok (17.10. 2024): Stretnutie s pánom Schejbalom
 
