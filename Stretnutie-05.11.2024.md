@@ -29,6 +29,7 @@
 * Kristián - Pause/Resume kamery (Issue#18)
 * Lenka - Ukladanie a Načítavanie kalibračného súboru (Issue#19)
 * Lenka - Implementovať kalibračné funkcie (Issue#20)
+* Lukáš, Alex, Kristián, Lenka - Pripraviť mock-up webovej stránky (Issue#17)
 
 ***
 #### Plán nasledujúceho stretnutia 
