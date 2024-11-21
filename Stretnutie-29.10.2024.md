@@ -13,12 +13,12 @@
 
 
 #### Agenda
-* Testovanie aplikácie so všetkými komponentami a zapojenou kamerou
+* Testovanie všetkých komponentov
 
 ***
 
 #### Práca na stretnutí 
-* Testovanie aplikácie: Testovanie aplikácie so všetkými komponentami a zapojenou kamerou, aby sa overila ich vzájomná funkčnosť a správne správanie aplikácie.
+* Testovanie komponentov: Testovanie všetkých komponentov zahŕňalo overenie správnej funkčnosti jednotlivých častí systému. Tím vykonal kontrolu každého komponentu, aby sa uistil, že všetky pracujú podľa očakávaní, správne vykonávajú svoje pridelené úlohy a spĺňajú požiadavky na funkčnosť. Cieľom bolo identifikovať prípadné chyby.
 
 ***
 
