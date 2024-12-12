@@ -8,7 +8,7 @@
 ***
 
 #### Vyhotovené tasky z posledného stretnutia
-* Tím dokoncil vsetky tasky co boli pridelene predoslom stretnuti
+* Tím dokončil všetky úlohy, ktoré mu boli pridelené na predchádzajúcom stretnutí.
 
 #### Agenda
 * Kamera komponent a prístup ku kamera driveru cez web
