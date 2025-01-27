@@ -26,8 +26,8 @@
  
 * Lenka - Pripraviť formulár kalibrácie (issue #9)
 * Lukáš - Pripraviť prvotnú verziu grafu (issue #10)
-* Kristián - Pridať výber pásu na vykresľovanie grafu do kamera komponentu (issue #13)
+* Kristián - Pause/Resume kamery (issue #18)
+* Alex - Pokračovať v tvorbe mockupov
 
 ***
 #### Plán nasledujúceho stretnutia 
-Utorok (05.11.2024): Prideľovanie ďalších taskov
