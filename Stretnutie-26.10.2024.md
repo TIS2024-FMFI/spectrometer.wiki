@@ -30,6 +30,9 @@
  
 * Alex - Zlepenie všetkých komponentov do jednej funkčnej aplikácie.
 * Alex - Otestovanie aplikácie so spektrometrom.
+* Lenka - Pridanie matematických funkcií
+* Kristián - Pridať výber pásu na vykresľovanie grafu do kamera komponentu
+* Lukáš - Pridať funkcionalitu približovania do grafu
 
 ***
 #### Plán nasledujúceho stretnutia 
