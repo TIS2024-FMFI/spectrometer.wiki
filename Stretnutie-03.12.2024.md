@@ -42,7 +42,7 @@ Tlačidlo „Home“:
 Presmeruje užívateľa späť na Hlavnú stránku, čím ukončí aktuálne meranie a vráti sa na úvod.
 
 #### Rozdelenie úloh na ďalší týždeň
-* 
+* každý člen tímu pracuje na nedokončených taskoch
 
 ***
 #### Plán nasledujúceho stretnutia
