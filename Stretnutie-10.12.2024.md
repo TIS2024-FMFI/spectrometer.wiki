@@ -25,7 +25,7 @@
  
 * Alex - Nájsť spôsob, ako sa dostať k ovládaču kamery prostredníctvom webového rozhrania
 * Lukáš - Refaktorovať grafový komponent
+* Kristián - [GRAPH] Pridanie funkcionality referenčného grafu (issue#51)
+* Lenka - [CALIBRATION] Pridať zobrazenie kalibračnej priamky (issue#47)
 
 ***
-#### Plán nasledujúceho stretnutia 
-Utorok (17.12.2024)
